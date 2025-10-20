@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Periodic Table</title>
+
+</head>
+<style>
+    /* Background & container */
+.background {
+  background-color: rgb(241, 227, 206);
+  text-align: center;
+}
+
+.container {
+  margin: 90px auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Table styling */
+table {
+  border-collapse: collapse;
+  text-align: center;
+}
+
+td, th {
+  width: 40px;
+  height: 40px;
+  text-align: center;
+  border: 1px solid #ccc;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  cursor: default;
+}
+
+/* Colors */
+.colorone { background-color: aquamarine; }
+.colortwo { background-color: rgb(93, 198, 93); }
+.colorthree { background-color: rgb(167, 167, 255); }
+.colorfour { background-color: rgb(246, 6, 146); }
+.colorfive { background-color: rgb(186, 246, 6); }
+.colorsix { background-color: rgb(61, 188, 223); }
+.colorseven { background-color: rgb(104, 108, 108); color: white; }
+.coloreight { background-color: rgb(128, 50, 135); color: white; }
+.colornine { background-color: rgb(189, 232, 14); }
+
+</style>
+
+<body class="background">
+    <div class="container">
+        <table border="0" cellspacing="0">
+            <tr>
+                <th class="colorone">H</th>
+                <th colspan="17"></th>
+                <th class="colorone">He</th>
+            </tr>
+            <tr>
+                <td class="colortwo">Li</td>
+                <td class="colorthree">Be</td>
+                <td colspan="10"></td>
+                <td class="colorseven">B</td>
+                <td class="colorseven">C</td>
+                <td class="coloreight">N</td>
+                <td class="coloreight">O</td>
+                <td class="colornine">F</td>
+                <td class="colornine">Ne</td>
+            </tr>
+            <tr>
+                <td class="colortwo">Na</td>
+                <td class="colorthree">Mg</td>
+                <td colspan="10"></td>
+                <td class="colorseven">Al</td>
+                <td class="colorseven">Si</td>
+                <td class="coloreight">P</td>
+                <td class="coloreight">S</td>
+                <td class="colornine">Cl</td>
+                <td class="colornine">Ar</td>
+            </tr>
+            <tr>
+                <td class="colortwo">K</td>
+                <td class="colorthree">Ca</td>
+                <td class="colorfour">Sc</td>
+                <td class="colorfive">Ti</td>
+                <td class="colorsix">V</td>
+                <td class="colorsix">Cr</td>
+                <td class="colorsix">Mn</td>
+                <td class="colorsix">Fe</td>
+                <td class="colorsix">Co</td>
+                <td class="colorsix">Ni</td>
+                <td class="colorsix">Cu</td>
+                <td class="colorsix">Zn</td>
+                <td class="colorseven">Ga</td>
+                <td class="colorseven">Ge</td>
+                <td class="coloreight">As</td>
+                <td class="coloreight">Se</td>
+                <td class="colornine">Br</td>
+                <td class="colornine">Kr</td>
+            </tr>
+            <tr>
+                <td class="colortwo">Rb</td>
+                <td class="colorthree">Sr</td>
+                <td class="colorfour">Y</td>
+                <td class="colorfive">Zr</td>
+                <td class="colorsix">Nb</td>
+                <td class="colorsix">Mo</td>
+                <td class="colorsix">Tc</td>
+                <td class="colorsix">Ru</td>
+                <td class="colorsix">Rh</td>
+                <td class="colorsix">Pd</td>
+                <td class="colorsix">Ag</td>
+                <td class="colorsix">Cd</td>
+                <td class="colorseven">In</td>
+                <td class="colorseven">Sn</td>
+                <td class="coloreight">Sb</td>
+                <td class="coloreight">Te</td>
+                <td class="colornine">I</td>
+                <td class="colornine">Xe</td>
+            </tr>
+            <tr>
+                <td class="colortwo">Cs</td>
+                <td class="colorthree">Ba</td>
+                <td class="colorfour">La</td>
+                <td class="colorfive">Hf</td>
+                <td class="colorsix">Ta</td>
+                <td class="colorsix">W</td>
+                <td class="colorsix">Re</td>
+                <td class="colorsix">Os</td>
+                <td class="colorsix">Ir</td>
+                <td class="colorsix">Pt</td>
+                <td class="colorsix">Au</td>
+                <td class="colorsix">Hg</td>
+                <td class="colorseven">Tl</td>
+                <td class="colorseven">Pb</td>
+                <td class="coloreight">Bi</td>
+                <td class="coloreight">Po</td>
+                <td class="colornine">At</td>
+                <td class="colornine">Rn</td>
+            </tr>
+            <tr>
+                <td class="colortwo">Fr</td>
+                <td class="colorthree">Ra</td>
+                <td class="colorfour">Ac</td>
+                <td class="colorfive">Rf</td>
+                <td class="colorsix">Db</td>
+                <td class="colorsix">Sg</td>
+                <td class="colorsix">Bh</td>
+                <td class="colorsix">Hs</td>
+                <td class="colorsix">Mt</td>
+                <td class="colorsix">Ds</td>
+                <td class="colorsix">Rg</td>
+                <td class="colorsix">Cn</td>
+                <td class="colorseven">Nh</td>
+                <td class="colorseven">Fl</td>
+                <td class="coloreight">Mc</td>
+                <td class="coloreight">Lv</td>
+                <td class="colornine">Ts</td>
+                <td class="colornine">Og</td>
+            </tr>
+            <tr><td colspan="19" style="height: 15px;"></td></tr>
+            <tr>
+                <td colspan="4"></td>
+                <td class="colorfive">Ce</td>
+                <td class="colorsix">Pr</td>
+                <td class="colorsix">Nd</td>
+                <td class="colorsix">Pm</td>
+                <td class="colorsix">Sm</td>
+                <td class="colorsix">Eu</td>
+                <td class="colorsix">Gd</td>
+                <td class="colorsix">Tb</td>
+                <td class="colorsix">Dy</td>
+                <td class="colorseven">Ho</td>
+                <td class="colorseven">Er</td>
+                <td class="coloreight">Tm</td>
+                <td class="coloreight">Yb</td>
+                <td class="colornine">Lu</td>
+            </tr>
+            <tr>
+                <td colspan="4"></td>
+                <td class="colorfive">Th</td>
+                <td class="colorsix">Pa</td>
+                <td class="colorsix">U</td>
+                <td class="colorsix">Np</td>
+                <td class="colorsix">Pu</td>
+                <td class="colorsix">Am</td>
+                <td class="colorsix">Cm</td>
+                <td class="colorsix">Bk</td>
+                <td class="colorsix">Cf</td>
+                <td class="colorseven">Es</td>
+                <td class="colorseven">Fm</td>
+                <td class="coloreight">Md</td>
+                <td class="coloreight">No</td>
+                <td class="colornine">Lr</td>
+            </tr>
+        </table>
+    </div>
+</body>
+
+</html>

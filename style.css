@@ -1,0 +1,39 @@
+
+.background {
+  background-color: rgb(241, 227, 206);
+  text-align: center;
+}
+
+.container {
+  margin: 90px auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Table styling */
+table {
+  border-collapse: collapse;
+  text-align: center;
+}
+
+td, th {
+  width: 40px;
+  height: 40px;
+  text-align: center;
+  border: 1px solid #ccc;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  cursor: default;
+}
+
+/* Colors */
+.colorone { background-color: aquamarine; }
+.colortwo { background-color: rgb(93, 198, 93); }
+.colorthree { background-color: rgb(167, 167, 255); }
+.colorfour { background-color: rgb(246, 6, 146); }
+.colorfive { background-color: rgb(186, 246, 6); }
+.colorsix { background-color: rgb(61, 188, 223); }
+.colorseven { background-color: rgb(104, 108, 108); color: white; }
+.coloreight { background-color: rgb(128, 50, 135); color: white; }
+.colornine { background-color: rgb(189, 232, 14); }
